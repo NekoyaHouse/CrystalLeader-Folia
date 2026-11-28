@@ -64,9 +64,9 @@ Regions:
         z: 150
   kitCreator:
     world: "world"
-    x: 37
-    y: 12
-    z: 0
+    x: 37.5
+    y: 12.0
+    z: 0.5
 
 Messages:
   cantUseThisInPvp: "&e这里是 PVP 场地，暂时不能用这个命令喵～先回安全区吧！"

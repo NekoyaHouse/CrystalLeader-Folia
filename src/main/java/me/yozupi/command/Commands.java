@@ -9,6 +9,7 @@ public class Commands {
         add(new ClearCommand());
         add(new CleanCommand());
         add(new DonateCommand());
+        add(new HelpCommand());
         add(new NetherCommand());
         add(new RkitCommand());
         add(new SpawnCommand());
